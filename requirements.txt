@@ -1,0 +1,7 @@
+streamlit==1.68.0
+scikit-learn==1.9.1
+pandas==3.1.2
+numpy==2.5.5
+altair==6.4.0
+holidays==0.110
+joblib==1.6.0

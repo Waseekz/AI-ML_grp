@@ -1,0 +1,13 @@
+# Python environment and caches: rebuilt from requirements.txt
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Old copies kept only on this laptop
+app_backup_older_notebooks/
+models_backup_sklearn_1.10.0/
+
+# Never upload passwords or keys
+.streamlit/secrets.toml
+.env
