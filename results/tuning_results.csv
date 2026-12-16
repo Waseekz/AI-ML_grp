@@ -1,0 +1,5 @@
+Model,Default CV RMSE,Tuned CV RMSE,Best params,Combinations,Fits,Time_s,Improvement_%
+MLR,1600.4213086354034,1347.966172769113,"{'model__alpha': 1000, 'poly__degree': 2}",10,50,1,15.774292338156004
+SVR,1902.6579195008237,1241.7820448704792,"{'regressor__model__C': 3, 'regressor__model__epsilon': 0.05, 'regressor__model__gamma': 0.01}",18,90,152,34.73435071311874
+Random Forest,1760.1768091652964,1649.164401561498,"{'max_depth': 20, 'max_features': 0.5, 'min_samples_leaf': 1}",8,40,149,6.3068895707381945
+Gradient Boosting,1633.760262723962,1513.5709342651257,"{'l2_regularization': 1.0, 'learning_rate': 0.05, 'max_iter': 800, 'max_leaf_nodes': 31}",16,80,58,7.356607404469795
