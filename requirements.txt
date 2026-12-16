@@ -5,3 +5,8 @@ numpy==2.5.5
 altair==6.4.0
 holidays==0.110
 joblib==1.6.0
+
+# for the notebooks (01, 02, 03)
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter
